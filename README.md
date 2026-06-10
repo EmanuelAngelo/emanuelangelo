@@ -16,22 +16,34 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I'm a **Full Stack Developer** based in Brazil, focused on building scalable web applications, business systems, ERP integrations, dashboards, and internal tools that solve real operational problems.
+> Full Stack Developer focused on scalable web applications, ERP integrations, dashboards, and internal tools that solve real operational challenges.
 
-I work mainly with **Python, Django, Vue.js, JavaScript, SQL Server, PostgreSQL and Power BI**, connecting backend architecture, frontend interfaces and business intelligence into practical solutions.
+Based in **Brazil**, I design and deliver end-to-end solutions — from backend architecture and APIs to frontend interfaces and business intelligence — with a strong emphasis on maintainability and business impact.
 
-- 🚀 **Experience:** <!--EXPERIENCE-->3+<!--/EXPERIENCE--> years building web applications
-- 🧠 **Main focus:** Django, Vue.js, APIs, dashboards and business process automation
-- 🔗 **Business experience:** ERP integrations, internal systems and decision-support tools
-- 🌎 **Location:** Brazil
-- 💬 **Languages:** Portuguese Native | English B2/C1
-- 🤝 **Open to:** Remote opportunities, freelance projects and international collaboration
+| | |
+| :--- | :--- |
+| **Experience** | <!--EXPERIENCE-->3+<!--/EXPERIENCE--> years building production web applications |
+| **Core focus** | Django, Vue.js, REST APIs, dashboards & process automation |
+| **Domain** | ERP integrations, internal systems & decision-support tools |
+| **Languages** | Portuguese (Native) · English (B2/C1) |
+| **Availability** | Remote opportunities, freelance projects & international collaboration |
 
 ---
 
-## 🛠️ Tech Stack
+## Expertise
+
+| Area | What I deliver |
+| :--- | :--- |
+| **Business Systems** | ERP integrations, workflow automation, operational dashboards |
+| **Backend** | REST APIs, Django, data modeling, SQL optimization |
+| **Frontend** | Vue.js, Vuetify, Tailwind CSS, responsive interfaces |
+| **Data & BI** | Power BI reports, SQL Server & PostgreSQL pipelines |
+
+---
+
+## Tech Stack
 
 ### Backend
 <p>
@@ -55,7 +67,7 @@ I work mainly with **Python, Django, Vue.js, JavaScript, SQL Server, PostgreSQL 
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
 </p>
 
-### Tools
+### DevOps & Tools
 <p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
@@ -64,7 +76,20 @@ I work mainly with **Python, Django, Vue.js, JavaScript, SQL Server, PostgreSQL 
 
 ---
 
-## 🚀 What I Build
+## GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=emanuelangelo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=emanuelangelo&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=emanuelangelo&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Top Languages" />
+</p>
+
+---
+
+## What I Build
 
 ```js
 const emanuel = {
@@ -80,3 +105,16 @@ const emanuel = {
   ],
   currentlyImproving: ["Cloud Deployments", "Clean Architecture", "Advanced Frontend"]
 };
+```
+
+---
+
+<p align="center">
+  <i>Open to meaningful projects and international collaboration.</i>
+  <br/>
+  <a href="mailto:emanuelangelo@outlook.com.br">emanuelangelo@outlook.com.br</a>
+  ·
+  <a href="https://www.linkedin.com/in/emanuelangelo/">LinkedIn</a>
+  ·
+  <a href="https://emanuelangelo.com/">Portfolio</a>
+</p>
