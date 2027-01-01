@@ -1,120 +1,57 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=220&section=header&text=Emanuel%20Angelo&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Python%20%7C%20Django%20%7C%20Vue.js&descAlignY=58&descSize=18" />
-</p>
+<img src="./banner.svg" width="100%" alt="Emanuel Angelo — Analista de Distribuição Pleno na Equatorial Energia e Desenvolvedor Full Stack" />
 
 <p align="center">
-  <a href="mailto:emanuelangelo@outlook.com.br">
-    <img src="https://img.shields.io/badge/Email-Contact-2563EB?style=for-the-badge&logo=microsoftoutlook&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/emanuelangelo/">
-    <img src="https://img.shields.io/badge/LinkedIn-Emanuel%20Angelo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://emanuelangelo.com/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-111827?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
+  <a href="https://emanuelangelo.com/">Portfólio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/emanuelangelo/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:emanuelangelo@outlook.com.br">E-mail</a> &nbsp;·&nbsp;
+  <a href="#english">English</a>
 </p>
 
----
+Na **Equatorial Energia**, combino análise de distribuição e desenvolvimento de software. Crio ferramentas para que as equipes identifiquem demandas pendentes e descubram quais automações falharam.
 
-## About Me
+Tenho <!--EXPERIENCE-->5+<!--/EXPERIENCE--> anos de experiência com aplicações web. Desenvolvo sistemas internos com **Django** e **Vue.js**, analiso dados com **SQL** e automatizo processos com **Power Apps** e **Power Automate**.
 
-> Full Stack Developer focused on scalable web applications, ERP integrations, dashboards, and internal tools that solve real operational challenges.
+## Projetos em destaque
 
-Based in **Brazil**, I design and deliver end-to-end solutions — from backend architecture and APIs to frontend interfaces and business intelligence — with a strong emphasis on maintainability and business impact.
+### Elozumi · SaaS próprio
 
-| | |
+Estou desenvolvendo o Elozumi para que cada equipe tenha seu próprio espaço de gestão de demandas. Cada uma pode receber solicitações pelo Microsoft Forms e configurar a integração de forma independente.
+
+`Python` `Django` `Vue.js` `Microsoft Forms`
+
+### CoraFlow · Piloto na Equatorial Energia
+
+Criei um quadro compartilhado para que a equipe acompanhe as demandas em um só lugar. A equipe da Equatorial Energia testou o CoraFlow em um projeto-piloto.
+
+`Django REST Framework` `Vue 3` `TypeScript`
+
+## Repositórios públicos
+
+| Projeto | O que você encontra no repositório |
 | :--- | :--- |
-| **Experience** | <!--EXPERIENCE-->3+<!--/EXPERIENCE--> years building production web applications |
-| **Core focus** | Django, Vue.js, REST APIs, dashboards & process automation |
-| **Domain** | ERP integrations, internal systems & decision-support tools |
-| **Languages** | Portuguese (Native) · English (B2/C1) |
-| **Availability** | Remote opportunities, freelance projects & international collaboration |
+| [**Flow Control Dashboard**](https://github.com/EmanuelAngelo/flow-control-dashboard) | Painel que consulta o Microsoft Dataverse para acompanhar execuções de fluxos do Power Automate. |
+| [**Círculo Financeiro**](https://github.com/EmanuelAngelo/Circulo-Financeiro) | Aplicação em Django e Vue 3 que separa o saldo atual das contas pendentes e acompanha limites de gastos por categoria. |
+| [**MSN Reborn**](https://github.com/EmanuelAngelo/msn-reborn) | Chat em tempo real com status de presença e chamadas de atenção, feito com Django Channels e Vue 3. |
+| [**Traffic Light Monitor**](https://github.com/EmanuelAngelo/traffic-light-monitor) | O OpenCV identifica a cor do semáforo em vídeo e um serviço em FastAPI envia as mudanças ao navegador via WebSocket. |
+| [**Sorteio Live**](https://github.com/EmanuelAngelo/sorteio-live-twitch-kick-youtube) | Sorteios por comandos no chat da Twitch, do YouTube e da Kick, com animação para OBS. |
 
----
+[Ver todos os repositórios públicos →](https://github.com/EmanuelAngelo?tab=repositories)
 
-## Expertise
+## Como trabalho
 
-| Area | What I deliver |
-| :--- | :--- |
-| **Business Systems** | ERP integrations, workflow automation, operational dashboards |
-| **Backend** | REST APIs, Django, data modeling, SQL optimization |
-| **Frontend** | Vue.js, Vuetify, Tailwind CSS, responsive interfaces |
-| **Data & BI** | Power BI reports, SQL Server & PostgreSQL pipelines |
+- **Backend e integrações** · Modelo dados, desenvolvo APIs REST com Python e Django e integro sistemas internos ao ERP.
+- **Frontend** · Crio interfaces responsivas com Vue.js, TypeScript, Vuetify e Tailwind CSS.
+- **Dados e BI** · Escrevo e otimizo consultas SQL no SQL Server e no PostgreSQL e preparo painéis no Power BI.
+- **Power Platform** · Crio aplicativos no Power Apps, automatizo etapas com Power Automate e acompanho a execução dos fluxos pelo Dataverse.
 
----
+Aberto a projetos freelance, vagas remotas e colaborações internacionais. [Vamos conversar?](mailto:emanuelangelo@outlook.com.br)
 
-## Tech Stack
+## English
 
-### Backend
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django%20REST-ff1709?style=flat-square&logo=django&logoColor=white"/>
-</p>
+I'm a **Distribution Analyst and Full Stack Developer** at Equatorial Energia in Brazil. I build web applications with Django and Vue.js, analyze operational data with SQL, and automate workflows with Power Apps and Power Automate.
 
-### Frontend
-<p>
-  <img src="https://img.shields.io/badge/Vue.js-42b883?style=flat-square&logo=vue.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Vuetify-1867C0?style=flat-square&logo=vuetify&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/>
-</p>
+I'm building **Elozumi**, a SaaS product that gives each team its own workspace for incoming requests. I also built **CoraFlow**, a shared request board piloted at Equatorial Energia. For a public example of my automation work, see [Flow Control Dashboard](https://github.com/EmanuelAngelo/flow-control-dashboard).
 
-### Database & BI
-<p>
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-</p>
+I'm open to remote roles, freelance projects and international collaboration. I speak Portuguese (native) and English (B2/C1).
 
-### DevOps & Tools
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-</p>
-
----
-
-## GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=emanuelangelo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=emanuelangelo&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=emanuelangelo&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Top Languages" />
-</p>
-
----
-
-## What I Build
-
-```js
-const emanuel = {
-  role: "Full Stack Developer",
-  mainStack: ["Python", "Django", "Vue.js", "JavaScript"],
-  databases: ["SQL Server", "PostgreSQL"],
-  interests: [
-    "Business Systems",
-    "ERP Integrations",
-    "Dashboards",
-    "Process Automation",
-    "Internal Tools"
-  ],
-  currentlyImproving: ["Cloud Deployments", "Clean Architecture", "Advanced Frontend"]
-};
-```
-
----
-
-<p align="center">
-  <i>Open to meaningful projects and international collaboration.</i>
-  <br/>
-  <a href="mailto:emanuelangelo@outlook.com.br">emanuelangelo@outlook.com.br</a>
-  ·
-  <a href="https://www.linkedin.com/in/emanuelangelo/">LinkedIn</a>
-  ·
-  <a href="https://emanuelangelo.com/">Portfolio</a>
-</p>
+[Get in touch](mailto:emanuelangelo@outlook.com.br) · [LinkedIn](https://www.linkedin.com/in/emanuelangelo/) · [Portfolio](https://emanuelangelo.com/)

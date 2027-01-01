@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="336" viewBox="0 0 1280 336" role="img" aria-labelledby="title">
+<title id="title">Emanuel Angelo — Analista de Distribuição Pleno e Desenvolvedor Full Stack</title>
+<defs>
+ <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#060f23"/><stop offset=".56" stop-color="#10275b"/><stop offset="1" stop-color="#154dd1"/></linearGradient>
+ <linearGradient id="line"><stop stop-color="#3978ff" stop-opacity="0"/><stop offset=".55" stop-color="#52a4ff"/><stop offset="1" stop-color="#71ffed"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.25" fill="#aaddff" opacity=".21"/></pattern>
+ <clipPath id="frame"><rect width="1280" height="336" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1280" height="336" fill="url(#bg)"/>
+<path d="M730 0H1280V336H730Z" fill="url(#grid)"/>
+<g fill="none" stroke="url(#line)">
+<path opacity='.32' stroke-width='1.6' d='M590 238 C800 429 900 429 1024 163 S1200 121 1360 -103'/>
+<path opacity='.32' stroke-width='1.6' d='M590 244 C800 422 900 422 1024 163 S1200 127 1360 -94'/>
+<path opacity='.32' stroke-width='1.6' d='M590 250 C800 415 900 415 1024 163 S1200 133 1360 -85'/>
+<path opacity='.32' stroke-width='1.6' d='M590 256 C800 408 900 408 1024 163 S1200 139 1360 -76'/>
+<path opacity='.32' stroke-width='1.6' d='M590 262 C800 401 900 401 1024 163 S1200 145 1360 -67'/>
+<path opacity='.32' stroke-width='1.6' d='M590 268 C800 394 900 394 1024 163 S1200 151 1360 -58'/>
+<path opacity='.32' stroke-width='1.6' d='M590 274 C800 387 900 387 1024 163 S1200 157 1360 -49'/>
+<path opacity='.32' stroke-width='1.6' d='M590 280 C800 380 900 380 1024 163 S1200 163 1360 -40'/>
+<path opacity='.32' stroke-width='1.6' d='M590 286 C800 373 900 373 1024 163 S1200 169 1360 -31'/>
+<path opacity='.32' stroke-width='1.6' d='M590 292 C800 366 900 366 1024 163 S1200 175 1360 -22'/>
+<path opacity='.32' stroke-width='1.6' d='M590 298 C800 359 900 359 1024 163 S1200 181 1360 -13'/>
+<path opacity='.32' stroke-width='1.6' d='M590 304 C800 352 900 352 1024 163 S1200 187 1360 -4'/>
+<path opacity='1' stroke-width='1.6' d='M590 310 C800 345 900 345 1024 163 S1200 193 1360 5'/>
+<path opacity='.32' stroke-width='1.6' d='M590 316 C800 338 900 338 1024 163 S1200 199 1360 14'/>
+<path opacity='.32' stroke-width='1.6' d='M590 322 C800 331 900 331 1024 163 S1200 205 1360 23'/>
+<path opacity='.32' stroke-width='1.6' d='M590 328 C800 324 900 324 1024 163 S1200 211 1360 32'/>
+<path opacity='.32' stroke-width='1.6' d='M590 334 C800 317 900 317 1024 163 S1200 217 1360 41'/>
+<path opacity='.32' stroke-width='1.6' d='M590 340 C800 310 900 310 1024 163 S1200 223 1360 50'/>
+<path opacity='.32' stroke-width='1.6' d='M590 346 C800 303 900 303 1024 163 S1200 229 1360 59'/>
+<path opacity='.32' stroke-width='1.6' d='M590 352 C800 296 900 296 1024 163 S1200 235 1360 68'/>
+<path opacity='.32' stroke-width='1.6' d='M590 358 C800 289 900 289 1024 163 S1200 241 1360 77'/>
+<path opacity='.32' stroke-width='1.6' d='M590 364 C800 282 900 282 1024 163 S1200 247 1360 86'/>
+<path opacity='.32' stroke-width='1.6' d='M590 370 C800 275 900 275 1024 163 S1200 253 1360 95'/>
+<path opacity='.32' stroke-width='1.6' d='M590 376 C800 268 900 268 1024 163 S1200 259 1360 104'/>
+<path opacity='.32' stroke-width='1.6' d='M590 382 C800 261 900 261 1024 163 S1200 265 1360 113'/>
+</g>
+<g fill="#95fff1" stroke="#95fff1">
+<circle cx="1024" cy="163" r="20" fill-opacity=".14" stroke-opacity=".5"/><circle cx="1024" cy="163" r="6"/>
+<circle cx="1152" cy="77" r="4"/><circle cx="891" cy="263" r="4"/>
+</g>
+<g font-family="Segoe UI, Arial, sans-serif">
+<path d="M65 58h38" stroke="#66f5df" stroke-width="4"/>
+<text x="119" y="65" font-size="19" letter-spacing="3.5" font-weight="bold" fill="#8dffeb">EQUATORIAL ENERGIA · BRASIL</text>
+<text x="60" y="154" font-size="80" font-weight="bold" letter-spacing="-3" fill="#fff">Emanuel Angelo<tspan fill="#66f5df">.</tspan></text>
+<text x="65" y="205" font-size="29" fill="#e0ebff">Analista de Distribuição Pleno · Desenvolvedor Full Stack</text>
+<text x="66" y="272" xml:space="preserve" font-size="22" font-weight="600" fill="#a9ccff">Django   /   Vue.js   /   SQL   /   Power Apps   /   Power Automate</text>
+</g></g></svg>
